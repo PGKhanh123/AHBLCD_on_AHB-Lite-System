@@ -24,4 +24,16 @@ set_property -dict { PACKAGE_PIN T22   IOSTANDARD LVCMOS33 } [get_ports { RsTx }
 #set_property -dict { PACKAGE_PIN R22   IOSTANDARD LVCMOS33 } [get_ports { LED[6] }]; #PMOD_2
 #set_property -dict { PACKAGE_PIN T23   IOSTANDARD LVCMOS33 } [get_ports { LED[7] }]; #PMOD_3
 
+## LCD DATA (4-bit mode)
+# LCD DATA (DB4-DB7)
+set_property -dict { PACKAGE_PIN L25 IOSTANDARD LVCMOS33 } [get_ports { LCD_D[0] }]; # LCD_DB4
+set_property -dict { PACKAGE_PIN M24 IOSTANDARD LVCMOS33 } [get_ports { LCD_D[1] }]; # LCD_DB5
+set_property -dict { PACKAGE_PIN M25 IOSTANDARD LVCMOS33 } [get_ports { LCD_D[2] }]; # LCD_DB6
+set_property -dict { PACKAGE_PIN L22 IOSTANDARD LVCMOS33 } [get_ports { LCD_D[3] }]; # LCD_DB7
+
+# LCD CONTROL
+set_property -dict { PACKAGE_PIN L24 IOSTANDARD LVCMOS33 } [get_ports { LCD_RW }];     # LCD_RW
+set_property -dict { PACKAGE_PIN L23 IOSTANDARD LVCMOS33 } [get_ports { LCD_RS }];     # LCD_RS
+set_property -dict { PACKAGE_PIN L20 IOSTANDARD LVCMOS33 } [get_ports { LCD_E  }];     # LCD_E
+
 
